@@ -331,7 +331,7 @@ Rules:
 | 3 | Picture-mode and audio-output control: API or settings shortcut? | §5.4 |
 | 4 | Token values for OLED black and Dusk themes | §3 |
 | 5 | Tonight card time window | §5.1 |
-| 6 | Licence, and whether "Harbour" is clear to use as a name | README |
+| 6 | Whether "Harbour" is clear to use as a name | README |
 | 7 | Crash reporting service | §7.4 |
 | 8 | Which apps (if any) honour deep links into a live game | §5.1 |
 
@@ -340,3 +340,4 @@ Rules:
 - **No Continue watching.** Apps open to their own home page regardless, so the row couldn't deliver what it promised.
 - **Schedule source** is the maintainer's choice and stays out of public docs (§7.2).
 - **No header status chips** (audio output, DNS).
+- **Licence:** MIT.

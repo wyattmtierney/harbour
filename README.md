@@ -5,8 +5,8 @@ Your apps, your teams, your inputs, and nothing sponsored.
 
 > Status: design complete, app not built yet. This repo holds the design spec and is looking for its first build. See [`docs/SPEC.md`](docs/SPEC.md).
 
-![Harbour home screen](docs/img/home.png)
-<!-- Export 01 Home from the Figma file at 1920×1080 and save it as docs/img/home.png -->
+![Harbour home screen: tonight's game card, followed teams, pinned apps and HDMI inputs](docs/img/home.png)
+<sub>Design mockup. Schedule details are illustrative.</sub>
 
 ---
 
@@ -73,8 +73,7 @@ Harbour never uninstalls anything. If you want to go further, the [debloat guide
 ## Design
 
 - **Build spec:** [`docs/SPEC.md`](docs/SPEC.md). Screens, states, tokens, focus rules, and the setup file format.
-- **Figma:** _link once the file is shared publicly_.
-- **Interactive prototype:** _link once shared_.
+- **Figma file and clickable prototype:** coming soon.
 
 ## Contributing
 
@@ -88,7 +87,7 @@ Please keep to the [focus and selection rules](docs/SPEC.md#4-focus-and-selectio
 
 ## Licence
 
-_[Pick a licence: MIT or Apache-2.0 are common for apps like this.]_
+[MIT](LICENSE) © 2026 Wyatt Tierney
 
 ---
 

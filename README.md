@@ -3,7 +3,7 @@
 **A quiet, ad-free home screen for Android TV and Google TV.**
 Your apps, your teams, your inputs, and nothing sponsored.
 
-> Status: design complete, app not built yet. This repo holds the design spec and is looking for its first build. See [`docs/SPEC.md`](docs/SPEC.md).
+> **Status:** being built on top of [Free My TV](https://github.com/wyattmtierney/free-my-tv), on its [`harbour` branch](https://github.com/wyattmtierney/free-my-tv/tree/harbour). This repo holds the design spec. See [`docs/SPEC.md`](docs/SPEC.md) and the [build progress](docs/SPEC.md#11-build-progress).
 
 ![Harbour home screen: tonight's game card, followed teams, pinned apps and HDMI inputs](docs/img/home.png)
 <sub>Design mockup. Schedule details are illustrative.</sub>

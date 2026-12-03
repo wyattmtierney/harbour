@@ -341,3 +341,22 @@ Rules:
 - **Schedule source** is the maintainer's choice and stays out of public docs (§7.2).
 - **No header status chips** (audio output, DNS).
 - **Licence:** MIT.
+
+---
+
+## 11. Build progress
+
+Harbour is being built as a redesign of [Free My TV](https://github.com/wyattmtierney/free-my-tv) (a hand-drawn Java launcher with no Gradle and no libraries), on its `harbour` branch. Free My TV already provides the launcher wiring, the Original/Free My TV switch, the app shelf, the recommendations carousel, and the weather and scores drawer.
+
+| Spec item | State | Where |
+|---|---|---|
+| Dark look all day (§3) | Done | `HomeView.checkNight` |
+| Focus vs selection (§4): white focus pill on tabs, white ring on shelf tiles | Done | `HomeView.drawLightTop`, `drawShelfTile` |
+| Tonight line on game day (§5.1) | Done, as text beside the title (not yet a focusable card) | `HomeView.refreshTonight` |
+| Followed teams, any ESPN team or a CFL team (§5.7) | Done in `config.properties` (`teams=`, up to 4) with `tools/espn_teams.py`; no on-TV picker yet | `Teams.java`, `SportsScores` |
+| Recommendations row (home) | Kept from Free My TV, by decision | `Recs`, `HomeView` |
+| Tonight card with *Watch live* (§5.1) | To do | |
+| Setup flow (§5.5–5.9), Settings › Personalize (§5.10) | To do | |
+| USB import/export and guest mode (§5.11, §5.12, §7.3) | To do | |
+| Empty and error states (§5.13–5.16) | To do | |
+| Accent colours, themes, Space Grotesk/Inter fonts (§3) | To do | |
